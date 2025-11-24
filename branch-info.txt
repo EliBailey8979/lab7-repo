@@ -1,5 +1,14 @@
 Branches in this repo (with details):
 
+- dependabot/github_actions/actions/checkout-6
+  SHA: fcc78fe8c5bfebc6af28c42a913837f33afb3444
+  Commits: 6
+  Recent commits:
+    fcc78fe | Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-11-24T16:59:48Z | Bump actions/checkout from 3 to 6
+    0474522 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-11-19T22:44:46Z | Auto-update branch-info.txt
+    99289dd | Author: eli bailey <233184559+EliBailey8979@users.noreply.github.com> | Committer: eli bailey <233184559+EliBailey8979@users.noreply.github.com> | Date: 2025-11-19T22:43:38Z | Merge branch 'lab7'
+    1b886de | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-11-19T22:42:40Z | Auto-update branch-info.txt
+    16e52fe | Author: eli bailey <233184559+EliBailey8979@users.noreply.github.com> | Committer: eli bailey <233184559+EliBailey8979@users.noreply.github.com> | Date: 2025-11-19T22:42:05Z | Completed test for lab7
 - lab7
   SHA: 16e52fee32fe4fa41d14b39483693ca3ef37b5b2
   Commits: 2
@@ -7,9 +16,10 @@ Branches in this repo (with details):
     16e52fe | Author: eli bailey <233184559+EliBailey8979@users.noreply.github.com> | Committer: eli bailey <233184559+EliBailey8979@users.noreply.github.com> | Date: 2025-11-19T22:42:05Z | Completed test for lab7
     c21f47e | Author: EliBailey8979 <233184559+EliBailey8979@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-11-18T15:55:00-05:00 | Initial commit
 - main
-  SHA: 99289ddd2c8f3deb6f66bfe7d9b1a462ec1eae75
-  Commits: 4
+  SHA: 0474522aaae149200006496138d4d365d1ed5d3b
+  Commits: 5
   Recent commits:
+    0474522 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-11-19T22:44:46Z | Auto-update branch-info.txt
     99289dd | Author: eli bailey <233184559+EliBailey8979@users.noreply.github.com> | Committer: eli bailey <233184559+EliBailey8979@users.noreply.github.com> | Date: 2025-11-19T22:43:38Z | Merge branch 'lab7'
     1b886de | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-11-19T22:42:40Z | Auto-update branch-info.txt
     16e52fe | Author: eli bailey <233184559+EliBailey8979@users.noreply.github.com> | Committer: eli bailey <233184559+EliBailey8979@users.noreply.github.com> | Date: 2025-11-19T22:42:05Z | Completed test for lab7
